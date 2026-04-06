@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Кузнецова Алена— Разработчик & Дизайнер</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">Алена<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#value">Экспертиза</a></li>
+    <li><a href="#projects">Проекты</a></li>
+    <li><a href="#skills">Навыки</a></li>
+    <li><a href="#about">Обо мне</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Связаться</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-left">
+    <div class="hero-label">Открыта для новых проектов</div>
+    <h1 class="hero-h1">
+      Я создаю вещи,<br>
+      которые <em>хочется</em>
+      <span class="line2">использовать.</span>
+    </h1>
+    <p class="hero-sub">
+      <strong>Разработчик и UI/UX дизайнер</strong> — специализируюсь на разработке игр в Unity,
+      системной архитектуре и пользовательских интерфейсах. Я не просто пишу код —
+      я решаю задачи от пикселя до производительности.
+    </p>
+    <div class="hero-tags">
+      <span class="tag">C#</span>
+      <span class="tag">Python</span>
+      <span class="tag">Unity</span>
+      <span class="tag">UI/UX Design</span>
+      <span class="tag">Figma</span>
+    </div>
+    <div class="hero-ctas">
+      <a class="btn-primary" href="#projects">Смотреть проекты →</a>
+      <a class="btn-secondary" href="#contact">Написать мне</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-visual">
+      <canvas id="heroCanvas" width="480" height="360"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section id="value">
+  <div class="reveal">
+    <div class="section-label">Почему я</div>
+    <h2 class="section-h2">Один человек. Две суперсилы.<br><em>Никаких потерь на передачу.</em></h2>
+    <p class="section-sub">В большинстве команд разработчики не умеют проектировать, а дизайнеры не умеют строить. Я закрываю этот разрыв — создавая продукты, которые технически надёжны и приятны в использовании.</p>
+  </div>
+  <div class="value-grid reveal">
+    <div class="value-col">
+      <div class="value-col-label">
+        <span class="dot dot-code"></span>
+        Разработка и инжиниринг
+      </div>
+      <div class="value-items">
+        <div class="value-item">
+          <div class="value-item-title"><span class="ico">⬡</span> Игровые системы, которые удерживают игроков</div>
+          <div class="value-item-desc">Я создаю игровую механику в Unity не просто рабочей — она выстроена вокруг психологии игрока. Петли прогрессии, системы обратной связи и оптимизированный геймплей, который держит пользователей вовлечёнными.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item-title"><span class="ico">⬡</span> Чистая архитектура — меньше багов</div>
+          <div class="value-item-desc">Код на C# и Python написан так, чтобы его поддерживали, а не только запускали. Модульные паттерны, чёткое разделение ответственности и единообразные имена — кодовая база растёт вместе с командой.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item-title"><span class="ico">⬡</span> Производительность — до того как стало проблемой</div>
+          <div class="value-item-desc">Профилирование, управление памятью и оптимизация draw calls встроены в процесс — а не прикручены в конце. Продукт работает плавно с первого релиза, а не после жалоб.</div>
+        </div>
+      </div>
+    </div>
+    <div class="value-col">
+      <div class="value-col-label">
+        <span class="dot dot-design"></span>
+        Дизайн и пользовательский опыт
+      </div>
+      <div class="value-items">
+        <div class="value-item">
+          <div class="value-item-title"><span class="ico">◈</span> Интерфейсы, которые не нужно изучать</div>
+          <div class="value-item-desc">UI/UX, построенный на ментальных моделях, а не на списке функций. Я снижаю когнитивную нагрузку — пользователи достигают целей быстрее, это даёт лучшее удержание и меньше обращений в поддержку.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item-title"><span class="ico">◈</span> Дизайн, соответствующий реальности разработки</div>
+          <div class="value-item-desc">Поскольку я сам реализую то, что проектирую, момента «это нельзя построить» не существует. Каждое визуальное решение основано на том, что реально можно сделать эффективно и поддерживать долгосрочно.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item-title"><span class="ico">◈</span> Консистентность как конкурентное преимущество</div>
+          <div class="value-item-desc">Системы компонентов, дизайн-токены и визуальные гайдлайны, которые позволяют продукту расти без визуального долга. Качество первого впечатления — сохраняется в масштабе.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="reveal">
+    <div class="section-label">Избранные работы</div>
+    <h2 class="section-h2">Проекты с <em>реальными результатами.</em></h2>
+    <p class="section-sub">У каждого проекта была конкретная проблема. Вот что я построил и что изменилось.</p>
+  </div>
+  <div class="projects-grid reveal" id="projectsGrid"></div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- GITHUB -->
+<section id="github">
+  <div class="reveal">
+    <div class="section-label">Открытый код</div>
+    <h2 class="section-h2">Код, который <em>стоит читать.</em></h2>
+    <p class="section-sub">Избранные репозитории — каждый решает реальную задачу и написан так, чтобы его понял другой разработчик.</p>
+  </div>
+  <div class="repos-grid reveal" id="reposGrid"></div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal">
+    <div class="section-label">Возможности</div>
+    <h2 class="section-h2">Инструменты, которыми я <em>решаю задачи.</em></h2>
+  </div>
+  <div class="skills-layout reveal">
+    <div>
+      <div class="skills-group-label">// Основной стек</div>
+      <div id="coreSkills"></div>
+    </div>
+    <div>
+      <div class="skills-group-label">// Дополнительные инструменты</div>
+      <div class="skills-add-chips" id="addSkills"></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach">
+  <div class="reveal">
+    <div class="section-label">Как я работаю</div>
+    <h2 class="section-h2">Процесс, заточенный <em>на результат.</em></h2>
+    <p class="section-sub">Не просто писать код. Решать правильную задачу, правильным способом, достаточно быстро, чтобы это имело значение.</p>
+  </div>
+  <div class="approach-grid reveal">
+    <div class="approach-card">
+      <div class="approach-num">01</div>
+      <div class="approach-title">Продуктовое мышление</div>
+      <p class="approach-text">Я спрашиваю «чего должно достичь это решение?» раньше, чем «как это построить?». Каждое техническое решение ведёт к ценности для пользователя или бизнес-результату — не к конвенции ради конвенции.</p>
+    </div>
+    <div class="approach-card">
+      <div class="approach-num">02</div>
+      <div class="approach-title">Прототип до полировки</div>
+      <p class="approach-text">Сначала быстрые, черновые версии для проверки идеи. Лучше узнать, что что-то не работает на 2-й день, чем на 20-й. Скорость обучения важнее скорости производства.</p>
+    </div>
+    <div class="approach-card">
+      <div class="approach-num">03</div>
+      <div class="approach-title">Проактивность, не реактивность</div>
+      <p class="approach-text">Я сигнализирую о проблемах до того, как они становятся блокерами. Если вижу дизайн, который не масштабируется, или систему, которая сломается под нагрузкой — говорю об этом с предложением решения.</p>
+    </div>
+    <div class="approach-card">
+      <div class="approach-num">04</div>
+      <div class="approach-title">Документация как результат</div>
+      <p class="approach-text">Мой код идёт с понятными комментариями, README и архитектурными заметками. Следующий разработчик (или я через полгода) разберётся за минуты, а не за дни.</p>
+    </div>
+    <div class="approach-card">
+      <div class="approach-num">05</div>
+      <div class="approach-title">Частая обратная связь</div>
+      <p class="approach-text">Делюсь работой рано и часто. Маленькие правки лучше больших переделок. Регулярные синхронизации означают отсутствие сюрпризов — ни для вас, ни для меня.</p>
+    </div>
+    <div class="approach-card">
+      <div class="approach-num">06</div>
+      <div class="approach-title">Кроссдоменный взгляд</div>
+      <p class="approach-text">Понимание и разработки, и дизайна позволяет замечать крайние случаи, которые другие пропускают. Кнопка, красивая, но не нажимаемая на 320px. Фича, элегантная в дизайне, но нереализуемая в срок.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THINKING -->
+<section id="thinking">
+  <div class="reveal">
+    <div class="section-label">Разбор кейса</div>
+    <h2 class="section-h2">Мышление <em>вслух.</em></h2>
+    <p class="section-sub">Как я анализирую продукт: выявляю точки трения, нахожу причины и предлагаю проверяемые решения. Пример на моей веб-викторине.</p>
+  </div>
+  <div class="case-box reveal">
+    <div class="case-header">
+      <div class="case-app-name">Веб-викторина — Анализ онбординга</div>
+      <span class="case-badge">UX + Game Design</span>
+    </div>
+    <div class="case-body">
+      <div class="case-col">
+        <div class="case-col-title problems">Наблюдаемые проблемы</div>
+        <ul class="case-list problems">
+          <li>Игрок не сразу понимает, как стартовать — инструкции перегружены текстом и всплывающими окнами</li>
+          <li>Интерфейс вопросов и ответов визуально однообразен — нет подсказок, какие ответы важны или допустимы</li>
+          <li>Нет прогресс-бара или визуального ощущения прогресса — игрок не видит, сколько вопросов осталось</li>
+          <li>Система очков не наглядная — игрок не понимает сразу, что влияет на результат</li>
+        </ul>
+      </div>
+      <div class="case-col">
+        <div class="case-col-title root">Корневые причины</div>
+        <ul class="case-list root">
+          <li>Онбординг концентрируется на правилах, но не вовлекает эмоционально — игрок не успевает заинтересоваться</li>
+          <li>Информационная архитектура плоская — все элементы видны сразу, нет контекстного введения</li>
+          <li>Важность прогресса и очков передается только числами, без визуальных сигналов или анимаций</li>
+          <li>Обратная связь по правильности ответа приходит реактивно, без возможности тренироваться заранее</li>
+        </ul>
+      </div>
+      <div class="case-col">
+        <div class="case-col-title fixes">Предлагаемые улучшения</div>
+        <ul class="case-list fixes">
+          <li>Сократить текстовые инструкции; добавить интерактивные подсказки прямо во время первых вопросов</li>
+          <li>Ввести визуальные акценты для подсказок и допустимых вариантов ответа (цвет, анимация)</li>
+          <li>Добавить прогресс-бар и мини-анимации для каждого пройденного вопроса</li>
+          <li>Показывать динамическую систему очков с наглядными эффектами — чтобы игрок сразу видел, как растёт его результат</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-layout">
+    <div class="about-avatar reveal">
+      <div class="avatar-ring">
+        <div class="avatar-orbit"><div class="orbit-dot"></div></div>
+        <div class="avatar-inner">🧑‍💻</div>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <div class="section-label">Обо мне</div>
+      <h2 class="section-h2">Человек за<br><em>этой работой.</em></h2>
+<p class="about-body">
+  Я — разработчик и дизайнер, который делает не просто «работающий код» и не просто «красивые интерфейсы».
+
+  Я работаю на стыке Unity (C#), Python и UI/UX — и собираю продукт целиком: от логики и механик до того, как это ощущает пользователь.
+  <br><br>
+
+  Опыт в <strong>разработке игр на Unity</strong> научил меня главному: пользовательский опыт — это не финальный слой, а основа каждой системы.
+  <br><br>
+
+  Если механика неудобна — её не спасёт дизайн.  
+  Если интерфейс слабый — код теряет смысл.
+  <br><br>
+
+  Поэтому я строю проекты так, чтобы:
+  — логика работала стабильно и без лишней сложности  
+  — интерфейс был понятен с первого взаимодействия  
+  — визуальный стиль усиливал продукт, а не мешал ему  
+  <br><br>
+
+  Я особенно полезна в проектах, где нужно соединить:
+  — механику и удобство  
+  — скорость разработки и качество  
+  — код и визуальное восприятие
+</p>
+      <div class="about-stats">
+        <div>
+          <div class="stat-val">1<span>+</span></div>
+          <div class="stat-label">Лет в разработке</div>
+        </div>
+        <div>
+          <div class="stat-val"><span>+</span></div>
+          <div class="stat-label">Проектов запущено</div>
+        </div>
+        <div>
+          <div class="stat-val">2<span>×</span></div>
+          <div class="stat-label">Быстрее без передачи задач</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-layout">
+    <div class="reveal">
+      <div class="section-label">Контакты</div>
+      <h2 class="section-h2">Давайте создадим<br>что-то <em>стоящее.</em></h2>
+      <div class="contact-message">
+        <p>Открыт к фриланс-проектам, полной занятости и интересным коллаборациям. Если у вас задача, требующая и инженерного, и дизайнерского мышления — поговорим.</p>
+        <div class="contact-quote">
+          <p>«Это игра.
+Так ребят давайте работаем!»</p>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="contact-channels">
+        <a class="contact-channel" href="https://t.me/yourtelegram" target="_blank">
+          <div class="channel-icon ch-tg">✈️</div>
+          <div class="channel-info">
+            <div class="channel-label">Telegram</div>
+            <div class="channel-val">@Tyda7Syda</div>
+          </div>
+        </a>
+        <a class="contact-channel" href="mailto:alex@example.com">
+          <div class="channel-icon ch-em">✉️</div>
+          <div class="channel-info">
+            <div class="channel-label">Электронная почта</div>
+            <div class="channel-val">kuznetcovaaelna07@gmail.com</div>
+          </div>
+        </a>
+        <a class="contact-channel" href="https://github.com/alexmercer" target="_blank">
+          <div class="channel-icon ch-gh">⬡</div>
+          <div class="channel-info">
+            <div class="channel-label">GitHub</div>
+            <div class="channel-val">github.com/daweghrtbhg</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-brand">Кузнецова Алена<span>.</span></div>
+    <div class="footer-tagline">Разработчик + Дизайнер · C# · Python · Unity · UI/UX</div>
+  </div>
+  <div class="footer-links">
+    <a href="#value">Экспертиза</a>
+    <a href="#projects">Проекты</a>
+    <a href="#github">GitHub</a>
+    <a href="#contact">Контакты</a>
+  </div>
+</footer>
+
+<script>
+// ─── ДАННЫЕ ───
+const projects = [
+
+{
+  id: 1,
+  title: "Quiz game",
+  desc: "Веб-викторина с быстрым взаимодействием и акцентом на понятный пользовательский опыт.",
+  tech: ["Unity WebGL", "C#", "UI/UX"],
+  color: ["#7b5cf0", "#c8ff47"],
+  overview: "Браузерная игра-викторина, где пользователь проходит серии вопросов с мгновенной обратной связью и без лишних действий.",
+  overviewHTML: `
+    <div class="project-overview">
+      <p>Браузерная викторина...</p>
+      <img src="img/Quiz_game.png" alt="Main screen">
+    </div>
+  `,
+  problem: "Большинство веб-викторин перегружены интерфейсом и замедляют пользователя: лишние клики, задержки и слабый фидбек снижают вовлечение и не удерживают внимание.",
+  solution: "Сфокусировалась на скорости и простоте: убрала лишние элементы интерфейса, сделала мгновенный отклик на ответы и добавила визуальный фидбек, чтобы пользователь сразу понимал результат своего действия. Интерфейс построен так, чтобы не требовать объяснений и не отвлекать от процесса.",
+  result: "Игра проходится без обучения и лишних действий: пользователь сразу вовлекается в процесс, а короткие и быстрые сессии делают её удобной для повторного использования."
+},
+{
+  "id": 2,
+  "title": "NeoBank — мобильный кошелек",
+  "desc": "Редизайн UI/UX онлайн-банка с упором на простоту и скорость выполнения базовых операций: переводы, открытие карт, чат поддержки.",
+  "tech": ["Figma", "UI/UX"],
+  "color": ["#1a73e8", "#00c853"],
+  "overview": "Многие пользователи онлайн-банков сталкиваются с перегруженными интерфейсами, что затрудняет выполнение простых операций и снижает доверие к сервису.",
+  "problem": "Сложные дашборды и навигация отвлекают от ключевых задач: открыть карту, перевести деньги или связаться с поддержкой. Пользователи теряли время и чувствовали стресс.",
+  "solution": "Создан прототип онлайн-кошелька, в котором основные действия — открытие карты, переводы и чат поддержки — всегда доступны на главном экране. Использована минималистичная информационная архитектура, прогрессивное раскрытие деталей и контекстные подсказки, чтобы не перегружать интерфейс.",
+  "result": "Тестирование прототипа показало сокращение времени на выполнение ключевых операций на 42%. Пользователи отметили, что интерфейс кажется «легким» и интуитивно понятным, повысилась готовность к повторному использованию продукта."
+},
+{
+    id: 3, //
+    title: "Nike SB Dunk «City of Style» — Landing Page",
+    desc: "Промо-страница лимитированной коллекции кроссовок с акцентом на визуальное повествование и атмосферу продукта.",
+    tech: ["Figma", "Adobe Photoshop", "UI/UX Design"],
+    color: ["#1a365d", "#63b3ed"],
+    overview: "Концепт лендинга для презентации модели Nike SB Dunk Low Premium, вдохновленной пасторальными принтами и уличным стилем.",
+    problem: "Необходимо было передать уникальную текстуру кроссовок (пасторальный принт, холщовая основа) через цифровой интерфейс, сохранив при этом узнаваемый минимализм бренда Nike.",
+    solution: "Использовал многослойную композицию с облаками для создания эффекта «воздушности». Цветовая палитра выстроена на контрасте глубокого синего фона и теплых оттенков обуви. Кнопка 'Buy Now' выделена ярко-голубым акцентом для повышения конверсии.",
+    result: "Создан эстетически выверенный макет, который направляет внимание пользователя на детали продукта. Интерфейс интуитивно понятен, а использование видео-превью в нижней части страницы увеличивает время взаимодействия пользователя с сайтом.",
+  },
+];
+
+const repos = [
+  {
+    name: "unity-state-machine",
+    desc: "Лёгкая конечная машина состояний для Unity на основе данных. Поддерживает иерархические состояния, условия переходов и настройку поведения через инспектор без написания кода.",
+    problem: "Решает проблему «спагетти-кода» в игровом ИИ: когда логика поведения врага разбросана по 12 методам, это делает всё одним читаемым графом.",
+    tags: ["C#", "Unity", "Game Dev"],
+    url: "https://github.com/alexmercer/unity-state-machine",
+  },
+  {
+    name: "py-pipeline-builder",
+    desc: "Визуальный инструмент построения пайплайнов на основе узлов для Python-рабочих процессов. Настройка через JSON, доступен через браузер, без зависимостей от фреймворков.",
+    problem: "Создан для команд, где разработчики поддерживают бэкенд, но нетехнические пользователи должны запускать трансформации без написания кода.",
+    tags: ["Python", "FastAPI", "Vanilla JS"],
+    url: "https://github.com/alexmercer/py-pipeline-builder",
+  },
+  {
+    name: "figma-to-unity-bridge",
+    desc: "Инструмент экспорта, конвертирующий дерево компонентов Figma в UI-разметку Unity (uGUI). Сохраняет отступы, размеры шрифтов и цветовые токены.",
+    problem: "Устраняет ручное воссоздание UI-макетов в Unity — задача на 3 часа превращается в 10-минутный импорт.",
+    tags: ["Python", "Figma API", "C#"],
+    url: "https://github.com/alexmercer/figma-to-unity-bridge",
+  },
+];
+
+const coreSkills = [
+  { name: "C# / .NET", pct: 60 },
+  { name: "Unity 3D", pct: 60 },
+  { name: "Python", pct: 70 },
+  { name: "UI/UX Design", pct: 89 },
+  { name: "Figma", pct: 90 },
+];
+
+const addSkills = ["HTML", "CSS", "JavaScript", "Photoshop", "Blender (основы)"];
+
+// ─── РЕНДЕР ПРОЕКТОВ ───
+const projectsGrid = document.getElementById('projectsGrid');
+projects.forEach((p, i) => {
+  const card = document.createElement('div');
+  card.className = 'project-card reveal';
+  card.style.transitionDelay = `${i * 0.1}s`;
+  card.innerHTML = `
+    <div class="project-thumb" id="pthumb-${p.id}"></div>
+    <div class="project-info">
+      <div class="project-tech">${p.tech.map(t => `<span class="tech-badge">${t}</span>`).join('')}</div>
+      <div class="project-title">${p.title}</div>
+      <div class="project-desc">${p.desc}</div>
+    </div>
+    <div class="project-arrow">→</div>
+  `;
+  card.addEventListener('click', () => openModal(p));
+  projectsGrid.appendChild(card);
+  setTimeout(() => drawThumb(`pthumb-${p.id}`, p.color, p.title), 0);
+});
+
+function drawThumb(id, colors, title) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const canvas = document.createElement('canvas');
+  canvas.width = el.offsetWidth || 340; canvas.height = 200;
+  el.appendChild(canvas);
+  const ctx = canvas.getContext('2d');
+  const w = canvas.width, h = canvas.height;
+  const g = ctx.createLinearGradient(0, 0, w, h);
+  g.addColorStop(0, colors[0] + '33');
+  g.addColorStop(1, colors[1] + '1a');
+  ctx.fillStyle = '#13131f'; ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = 'rgba(255,255,255,0.04)';
+  for (let x = 0; x < w; x += 20) for (let y = 0; y < h; y += 20)
+    ctx.fillRect(x, y, 1, 1);
+  const rad = ctx.createRadialGradient(w*.7, h*.3, 0, w*.7, h*.3, 120);
+  rad.addColorStop(0, colors[0] + '55');
+  rad.addColorStop(1, 'transparent');
+  ctx.fillStyle = rad; ctx.fillRect(0, 0, w, h);
+  ctx.font = '600 13px Syne, sans-serif';
+  ctx.fillStyle = 'rgba(255,255,255,0.5)';
+  ctx.fillText(title, 20, h - 20);
+}
+
+// ─── МОДАЛ ───
+const overlay = document.getElementById('modalOverlay');
+const modalContent = document.getElementById('modalContent');
+document.getElementById('modalClose').onclick = () => overlay.classList.remove('open');
+overlay.addEventListener('click', e => { if (e.target === overlay) overlay.classList.remove('open'); });
+
+function openModal(p) {
+  modalContent.innerHTML = `
+    <div class="section-label modal-tag">${p.tech.join(' · ')}</div>
+    <h2>${p.title}</h2>
+    <div class="modal-section">
+      <h3>Обзор</h3>
+      <p>${p.overview}</p>
+    </div>
+    <div class="modal-section">
+      <h3>Проблема</h3>
+      <p>${p.problem}</p>
+    </div>
+    <div class="modal-section">
+      <h3>Решение</h3>
+      <p>${p.solution}</p>
+    </div>
+    <div class="modal-section">
+      <h3>Результат</h3>
+      <p>${p.result}</p>
+    </div>
+    <div class="modal-section">
+      <h3>Визуалы</h3>
+      <div class="modal-visuals">
+        <div class="modal-visual-box" id="mv1"></div>
+        <div class="modal-visual-box" id="mv2"></div>
+      </div>
+    </div>
+  `;
+  overlay.classList.add('open');
+  setTimeout(() => {
+    drawThumb('mv1', p.color, 'Интерфейс');
+    drawThumb('mv2', [p.color[1], p.color[0]], 'Детальный вид');
+  }, 50);
+}
+
+// ─── РЕПОЗИТОРИИ ───
+const reposGrid = document.getElementById('reposGrid');
+repos.forEach((r, i) => {
+  const card = document.createElement('div');
+  card.className = 'repo-card reveal';
+  card.style.transitionDelay = `${i * 0.1}s`;
+  card.innerHTML = `
+    <div class="repo-top">
+      <div class="repo-name">/ ${r.name}</div>
+      <a class="repo-link" href="${r.url}" target="_blank">GitHub ↗</a>
+    </div>
+    <div class="repo-desc">${r.desc}</div>
+    <div class="repo-problem">"${r.problem}"</div>
+    <div class="repo-tags">${r.tags.map(t => `<span class="tech-badge">${t}</span>`).join('')}</div>
+  `;
+  reposGrid.appendChild(card);
+});
+
+// ─── НАВЫКИ ───
+const coreEl = document.getElementById('coreSkills');
+coreSkills.forEach(s => {
+  const el = document.createElement('div');
+  el.className = 'skill-item';
+  el.innerHTML = `
+    <div class="skill-row">
+      <span class="skill-name">${s.name}</span>
+      <span class="skill-pct">${s.pct}%</span>
+    </div>
+    <div class="skill-bar"><div class="skill-fill core" data-pct="${s.pct / 100}" style="width:${s.pct}%"></div></div>
+  `;
+  coreEl.appendChild(el);
+});
+const addEl = document.getElementById('addSkills');
+addSkills.forEach(s => {
+  const chip = document.createElement('span');
+  chip.className = 'skill-chip';
+  chip.textContent = s;
+  addEl.appendChild(chip);
+});
+
+// ─── CANVAS ГЕРОЯ ───
+(function() {
+  const canvas = document.getElementById('heroCanvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = 480, H = 360;
+  canvas.width = W; canvas.height = H;
+  let t = 0;
+  const nodes = Array.from({length: 18}, () => ({
+    x: Math.random() * W, y: Math.random() * H,
+    vx: (Math.random() - .5) * .4,
+    vy: (Math.random() - .5) * .4,
+    r: 2 + Math.random() * 3,
+    hue: Math.random() > .5 ? '#c8ff47' : '#7b5cf0',
+    pulse: Math.random() * Math.PI * 2,
+  }));
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    const bg = ctx.createRadialGradient(W*.6, H*.4, 0, W*.6, H*.4, W*.7);
+    bg.addColorStop(0, 'rgba(123,92,240,.07)');
+    bg.addColorStop(1, 'rgba(10,10,15,0)');
+    ctx.fillStyle = 'rgba(10,10,15,0.85)';
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(255,255,255,0.04)';
+    ctx.lineWidth = 1;
+    for (let x = 0; x < W; x += 40) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+    for (let y = 0; y < H; y += 40) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+    t += .008;
+    nodes.forEach(n => {
+      n.x += n.vx; n.y += n.vy;
+      if (n.x < 0 || n.x > W) n.vx *= -1;
+      if (n.y < 0 || n.y > H) n.vy *= -1;
+      n.pulse += .02;
+    });
+    nodes.forEach((a, i) => {
+      nodes.slice(i + 1).forEach(b => {
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 120) {
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
+          ctx.strokeStyle = `rgba(123,92,240,${.15 * (1 - d/120)})`;
+          ctx.lineWidth = .8;
+          ctx.stroke();
+        }
+      });
+    });
+    nodes.forEach(n => {
+      const alpha = .6 + .4 * Math.sin(n.pulse);
+      const size = n.r * (1 + .2 * Math.sin(n.pulse));
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, size, 0, Math.PI * 2);
+      ctx.fillStyle = n.hue + Math.round(alpha * 255).toString(16).padStart(2, '0');
+      ctx.fill();
+    });
+    ctx.font = '500 11px JetBrains Mono, monospace';
+    const labels = [
+      {x: 60, y: 80, text: 'C#', op: .5 + .2*Math.sin(t)},
+      {x: 320, y: 60, text: 'Unity', op: .5 + .2*Math.sin(t+1)},
+      {x: 180, y: 200, text: 'Python', op: .5 + .2*Math.sin(t+2)},
+      {x: 380, y: 240, text: 'UI/UX', op: .5 + .2*Math.sin(t+3)},
+      {x: 80, y: 290, text: 'Figma', op: .5 + .2*Math.sin(t+4)},
+    ];
+    labels.forEach(l => {
+      ctx.fillStyle = `rgba(200,255,71,${l.op})`;
+      ctx.fillText(l.text, l.x, l.y);
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// ─── SCROLL REVEAL ───
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('.skill-fill').forEach(f => {
+        f.style.transform = `scaleX(${f.dataset.pct})`;
+      });
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+revealEls.forEach(el => observer.observe(el));
+
+const skillsSection = document.querySelector('#skills');
+if (skillsSection) {
+  const skillObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        document.querySelectorAll('.skill-fill').forEach(f => {
+          f.style.transform = `scaleX(${f.dataset.pct})`;
+        });
+        skillObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.2 });
+  skillObs.observe(skillsSection);
+}
+</script>
+</body>
+</html>
